@@ -25,6 +25,15 @@ elif language == "German":
     print("Hallo")
 else:
     print("I do not know this language")
-    
 
-
+#Plural Machine
+word = "cat"
+irregular = {"child": "children", "man": "men"}
+if word in irregular:
+    print(irregular[word])
+elif word[-1] in ("s", "x", "z"):
+    print(word + "es")
+elif word[-1] == "y" and word[-2] not in ("a", "e", "i", "o", "u"):
+    print(word[:-1] + "ies")
+else:
+    print(word + "s")
