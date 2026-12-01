@@ -13,3 +13,18 @@ if day == "Mon":
 else:
     print("Weekday price")
 
+#Greeting Machine
+language = "German"
+if language == "English":
+    print("Hello")
+elif language == "Spanish":
+    print("Hola")
+elif language == "Turkish":
+    print("Merhaba")
+elif language == "German":
+    print("Hallo")
+else:
+    print("I do not know this language")
+    
+
+
